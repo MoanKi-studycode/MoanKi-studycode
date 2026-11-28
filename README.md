@@ -8,9 +8,6 @@
 
 <br/>
 
-<!-- Intro + Coding GIF on the right -->
-<img align="right" alt="Coding GIF" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
 ### 👨‍💻 About Me
 
 - 🎓 **Major:** Software Engineering & Information Systems
