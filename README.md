@@ -61,7 +61,7 @@
 
 <!-- Contribution Area Line Chart -->
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graphkayan.vercel.app/graph?username=MoanKi-studycode&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&custom_title=MoanKi's%20Contribution%20Activity" alt="Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MoanKi-studycode&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&custom_title=MoanKi's%20Contribution%20Activity" alt="Activity Graph" />
 </div>
 
 <br/>
