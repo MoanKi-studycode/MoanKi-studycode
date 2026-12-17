@@ -10,7 +10,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Major:** Software Engineering & Information Systems
+- 🎓 **Major:** Software Engineering & systems administrator
 - ⚙️ **Backend & Architecture:** Scalable APIs, Clean Architecture, High-Availability Systems (`C# / .NET`, `C / C++`, `PHP`, `PostgreSQL`)
 - 📱 **Mobile & Web:** Cross-platform apps & modern UI (`Flutter`, `React`, `Tailwind CSS`)
 - 🐧 **Systems & DevOps:** Linux server administration, containerization & load balancing (`Linux`, `Docker`, `Nginx`, `Bash`)
